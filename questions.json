@@ -1,0 +1,247 @@
+{
+  "heading": "Homework",
+  "topics": [
+  {
+    "heading": "Present Tense Part 1 & 2",
+    "questions": [
+      {
+        "questionNo": 1,
+        "question": "Which of the following sentences is correct?",
+        "options": [
+          { "text": "The ambassador has delivered the keynote address last Thursday." },
+          { "text": "The ambassador delivered the keynote address last Thursday." },
+          { "text": "The ambassador have delivered the keynote address last Thursday." },
+          { "text": "The ambassador has been delivering the keynote address last Thursday." }
+        ],
+        "answer": 1
+      },
+      {
+        "questionNo": 2,
+        "question": "Fill in the blank with the correct option.<br><i>\"The foundation _______ clean water to over three hundred villages in the region, and the work is far from over.\"</i>",
+        "options": [
+          { "text": "provided" },
+          { "text": "has provided" },
+          { "text": "was providing" },
+          { "text": "had provided" }
+        ],
+        "answer": 1
+      },
+      {
+        "questionNo": 3,
+        "question": "Fill in the blank with the correct option.<br><i>\"The professor _______ the same opening lecture every semester since the department was founded.\"</i>",
+        "options": [
+          { "text": "gave" },
+          { "text": "has given" },
+          { "text": "was giving" },
+          { "text": "had given" }
+        ],
+        "answer": 1
+      },
+      {
+        "questionNo": 4,
+        "question": "Which of the following sentences is incorrect?",
+        "options": [
+          { "text": "The volunteers have been distributing food parcels since the crisis began." },
+          { "text": "The scientist has submitted her findings and is awaiting peer review." },
+          { "text": "The construction crew have been laid the foundations for the past three weeks." },
+          { "text": "The attorney has been reviewing the case files since she was assigned to it." }
+        ],
+        "answer": 2
+      },
+      {
+        "questionNo": 5,
+        "question": "Three of the following sentences use the present perfect or present perfect continuous correctly and consistently for the same reason.<br><i>One does not belong. Identify the odd one out.</i>",
+        "options": [
+          { "text": "The scientist has been analysing the samples since the experiment began." },
+          { "text": "The relief workers have been operating in the flood-affected area for six weeks." },
+          { "text": "The board has approved the merger and issued a formal statement." },
+          { "text": "The legal team has been reviewing the contract since negotiations opened." }
+        ],
+        "answer": 2
+      }
+    ]
+  },
+  {
+    "heading": "Past Tense Part 1 & 2",
+    "questions": [
+      {
+        "questionNo": 6,
+        "question": "Fill in the blank with the correct option; to show a sequence of events:<br><i>\"The witnesses _______ the scene long before the investigators arrived to take statements.\"</i>",
+        "options": [
+          { "text": "left" },
+          { "text": "were leaving" },
+          { "text": "had left" },
+          { "text": "has left" }
+        ],
+        "answer": 2
+      },
+      {
+        "questionNo": 7,
+        "question": "Which of the following sentences is incorrect?",
+        "options": [
+          { "text": "The delegates had been negotiating the terms for weeks before an agreement was reached." },
+          { "text": "By the time the rescue team arrived, the survivors had been waiting for over twelve hours." },
+          { "text": "The architect had been designed the blueprint before the project was approved." },
+          { "text": "The committee had been deliberating since the proposal was first submitted." }
+        ],
+        "answer": 2
+      },
+      {
+        "questionNo": 8,
+        "question": "Read the two statements carefully.<br><i>Statement I: \"He would recognise her voice anywhere\" correctly describes a past habit.<br>Statement II: \"He would recognise her voice anywhere\" can suggest a future condition or expectation.</i>",
+        "options": [
+          { "text": "Both statements are correct." },
+          { "text": "Statement I is correct, but Statement II is incorrect." },
+          { "text": "Statement I is incorrect, but Statement II is correct." },
+          { "text": "Both statements are incorrect." }
+        ],
+        "answer": 2
+      },
+      {
+        "questionNo": 9,
+        "question": "Fill in the blank with the correct option.<br><i>\"If the crew _______ the warning signals earlier, the collision would have been avoided.\"</i>",
+        "options": [
+          { "text": "noticed" },
+          { "text": "had noticed" },
+          { "text": "would notice" },
+          { "text": "were noticing" }
+        ],
+        "answer": 1
+      },
+      {
+        "questionNo": 10,
+        "question": "Three of the following sentences use the past perfect or past perfect continuous correctly and consistently for the same reason.<br><i>One does not belong. Identify the odd one out.</i>",
+        "options": [
+          { "text": "The paramedics had been treating the patient for twenty minutes before the surgeon arrived." },
+          { "text": "The negotiators had been discussing the terms since the summit began." },
+          { "text": "By the time the power was restored, the technicians had repaired the fault and filed their report." },
+          { "text": "The volunteers had been packing supplies for hours before the convoy departed." }
+        ],
+        "answer": 2
+      }
+    ]
+  },
+  {
+    "heading": "Future Tense Part 1 & 2",
+    "questions": [
+      {
+        "questionNo": 11,
+        "question": "Fill in the blank (emphasis on result):<br><i>\"By the time the summit concludes, the delegates ______ a binding resolution on climate policy.\"</i>",
+        "options": [
+          { "text": "will have reached" },
+          { "text": "will have been reaching" },
+          { "text": "will reached" },
+          { "text": "will have reach" }
+        ],
+        "answer": 0
+      },
+      {
+        "questionNo": 12,
+        "question": "The sentence below contains an error.<br><i>\"By then, she will have understanding the full implications of the decision for years.\"</i><br>Which option correctly fixes the sentence?",
+        "options": [
+          { "text": "By then, she will have been understood the full implications of the decision for years." },
+          { "text": "By then, she will understood the full implications of the decision for years." },
+          { "text": "By then, she will have understood the full implications of the decision for years." },
+          { "text": "By then, she will been understanding the full implications of the decision for years." }
+        ],
+        "answer": 2
+      },
+      {
+        "questionNo": 13,
+        "question": "Which sentence does NOT use the future perfect continuous tense?",
+        "options": [
+          { "text": "By the time the trial ends, the jury will have been deliberating for three days." },
+          { "text": "By next spring, the researchers will have been conducting fieldwork for two years." },
+          { "text": "By the end of the decade, the organisation will have trained over a thousand volunteers." },
+          { "text": "By the time she retires, she will have been teaching at the same school for thirty years." }
+        ],
+        "answer": 2
+      },
+      {
+        "questionNo": 14,
+        "question": "Which sentence correctly expresses a prediction based on personal opinion rather than visible evidence?",
+        "options": [
+          { "text": "Look at the queue — we are going to wait for hours." },
+          { "text": "The bridge is cracking under the weight — it is going to collapse." },
+          { "text": "I believe the new policy will reduce congestion significantly." },
+          { "text": "The clouds are gathering — it is going to storm before evening." }
+        ],
+        "answer": 2
+      },
+      {
+        "questionNo": 15,
+        "question": "The sentence below contains an error.<br><i>\"If the committee will approve the proposal, the project will begin next month.\"</i><br>Which option correctly fixes the sentence?",
+        "options": [
+          { "text": "If the committee would approve the proposal, the project will begin next month." },
+          { "text": "If the committee approved the proposal, the project will begin next month." },
+          { "text": "If the committee approves the proposal, the project will begin next month." },
+          { "text": "If the committee is approving the proposal, the project will begin next month." }
+        ],
+        "answer": 2
+      }
+    ]
+  },
+  {
+    "heading": "Miscellaneous Tense MCQ",
+    "questions": [
+      {
+        "questionNo": 16,
+        "question": "Which of the following transformations best expresses that the action was already completed before another past event?<br><i>\"The surgeon prepares the operating theatre before the patient arrives.\"</i>",
+        "options": [
+          { "text": "The surgeon was preparing the operating theatre before the patient arrived." },
+          { "text": "The surgeon had prepared the operating theatre before the patient arrived." },
+          { "text": "The surgeon would have prepared the operating theatre before the patient arrived." },
+          { "text": "The surgeon was going to prepare the operating theatre before the patient arrived." }
+        ],
+        "answer": 1
+      },
+      {
+        "questionNo": 17,
+        "question": "Which of the following transformations does NOT express an action in progress at a specific past moment?<br><i>\"He writes the report. (the fire alarm goes off)\"</i>",
+        "options": [
+          { "text": "He was writing the report when the fire alarm went off." },
+          { "text": "He had been writing the report when the fire alarm went off." },
+          { "text": "He would be writing the report as the fire alarm went off." },
+          { "text": "He had written the report before the fire alarm went off." }
+        ],
+        "answer": 3
+      },
+      {
+        "questionNo": 18,
+        "question": "Transform the following sentence to show that the action was in progress at a specific past moment (not completed).<br><i>\"The ambassador addresses the assembly.\"</i>",
+        "options": [
+          { "text": "The ambassador had addressed the assembly." },
+          { "text": "The ambassador addressed the assembly." },
+          { "text": "The ambassador was addressing the assembly when the news broke." },
+          { "text": "The ambassador would have addressed the assembly." }
+        ],
+        "answer": 2
+      },
+      {
+        "questionNo": 19,
+        "question": "Which of the following transformations best expresses that an action was ongoing and its duration is the point ( not its result)?<br><i>\"She works on the investigation. (for two months, before the arrest)\"</i>",
+        "options": [
+          { "text": "She worked on the investigation for two months before the arrest." },
+          { "text": "She had worked on the investigation for two months before the arrest." },
+          { "text": "She had been working on the investigation for two months before the arrest." },
+          { "text": "She was going to work on the investigation for two months before the arrest." }
+        ],
+        "answer": 2
+      },
+      {
+        "questionNo": 20,
+        "question": "Which of the following transformations does NOT correctly move the sentence into the past while preserving its original meaning?<br><i>\"He owns the largest estate in the county.\"</i>",
+        "options": [
+          { "text": "He owned the largest estate in the county." },
+          { "text": "He was owning the largest estate in the county." },
+          { "text": "He had owned the largest estate in the county before the bankruptcy." },
+          { "text": "He had long owned the largest estate in the county." }
+        ],
+        "answer": 1
+      }
+    ]
+  }
+
+
+]
+}
